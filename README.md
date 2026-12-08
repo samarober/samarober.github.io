@@ -1,16 +1,42 @@
-# React + Vite
+# Portfolio — Roberto
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfolio personal hecho con **HTML, CSS y JavaScript** (sin frameworks ni build), listo para publicarse en **GitHub Pages**.
 
-Currently, two official plugins are available:
+## Estructura
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```
+.
+├── index.html          # Estructura de la página
+├── css/styles.css      # Estilos (variables de color al principio)
+├── js/data.js          # ← TU CONTENIDO: perfil, proyectos y stack
+├── js/main.js          # Lógica: pinta los datos, filtros, animaciones
+├── assets/
+│   ├── favicon.svg
+│   └── img/mi-foto.png
+└── .nojekyll           # Evita que GitHub Pages procese el sitio con Jekyll
+```
 
-## React Compiler
+## Personalizar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Contenido**: edita `js/data.js` (nombre, bio, proyectos, tecnologías, redes).
+- **Colores y fuentes**: cambia las variables de `:root` al inicio de `css/styles.css`.
+- **Foto**: sustituye `assets/img/mi-foto.png`.
 
-## Expanding the ESLint configuration
+## Ver en local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Abre `index.html` en el navegador, o lanza un servidor:
+
+```bash
+npx serve .
+# o
+python -m http.server 8000
+```
+
+## Publicar en GitHub Pages
+
+1. Sube estos archivos a la rama `main` del repositorio.
+2. En GitHub: **Settings → Pages → Build and deployment**.
+3. Source: **Deploy from a branch** · Branch: **main** · Carpeta: **/ (root)** → Save.
+4. En un par de minutos estará en `https://samarober.github.io/my-portfolio/`.
+
+> Truco: si llamas al repositorio `samarober.github.io`, la web quedará en `https://samarober.github.io/` directamente.

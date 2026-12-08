@@ -1,13 +1,119 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>my-portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roberto · Portfolio</title>
+  <meta name="description" content="Portfolio de Roberto, estudiante de Desarrollo de Aplicaciones Web." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- =========================================
+       NAVEGACIÓN
+       ========================================= -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__logo">
+        <span class="accent">&gt;</span> <span id="nav-name">roberto</span><span class="cursor">_</span>
+      </a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#stack">stack</a></li>
+        <li><a href="#proyectos">proyectos</a></li>
+        <li><a href="#contacto">contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- =========================================
+         HERO
+         ========================================= -->
+    <header class="hero reveal" id="inicio">
+      <div class="hero__text">
+        <p class="hero__greeting">// Hola, soy</p>
+        <h1 class="hero__name" id="profile-name"></h1>
+        <p class="hero__role" id="profile-role"></p>
+        <p class="hero__bio" id="profile-bio"></p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" id="btn-contact" href="#contacto">Contactar</a>
+          <a class="btn btn--secondary" id="btn-github" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+
+        <!-- El toque 'dev' tipo terminal -->
+        <div class="terminal">
+          <span class="accent">&gt;</span>
+          <span class="t-key">focus.current</span>
+          <span class="t-eq">=</span>
+          <span class="t-val" id="focus-value"></span>
+        </div>
+      </div>
+
+      <div class="hero__photo">
+        <img id="profile-photo" alt="Foto de perfil" />
+      </div>
+    </header>
+
+    <!-- =========================================
+         STACK TÉCNICO
+         ========================================= -->
+    <section class="section reveal" id="stack">
+      <h2 class="section__title">// stack técnico</h2>
+      <div class="grid grid--3" id="stack-grid"></div>
+    </section>
+
+    <!-- =========================================
+         PROYECTOS
+         ========================================= -->
+    <section class="section reveal" id="proyectos">
+      <h2 class="section__title">// proyectos</h2>
+      <div class="filters" id="project-filters" role="tablist" aria-label="Filtrar proyectos"></div>
+      <div class="grid grid--2" id="projects-grid"></div>
+    </section>
+
+    <!-- =========================================
+         CONTACTO
+         ========================================= -->
+    <section class="section reveal" id="contacto">
+      <h2 class="section__title">// contacto</h2>
+      <div class="contact">
+        <p class="contact__text">
+          ¿Tienes una idea, una oferta o simplemente quieres saludar?
+          Mi bandeja de entrada está abierta.
+        </p>
+        <div class="contact__actions">
+          <a class="btn btn--primary" id="contact-email">Enviar email</a>
+          <button class="btn btn--secondary" id="copy-email" type="button">Copiar email</button>
+        </div>
+        <div class="contact__links" id="social-links"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>
+      <span class="accent">&lt;/&gt;</span> Hecho con HTML, CSS y JS ·
+      <span id="year"></span> · <span id="footer-name"></span>
+    </p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Los datos van primero, la lógica después -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
 </html>

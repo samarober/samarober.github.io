@@ -1,13 +1,29 @@
-export const profile = {
+// =========================================
+// DATOS DEL PORTFOLIO
+// Edita este archivo para cambiar el contenido de la web.
+// No hace falta tocar el HTML ni el resto del JS.
+// =========================================
+
+const profile = {
   name: "Roberto",
   role: "Estudiante de Desarrollo de Aplicaciones Web",
   shortBio:
     "Construyendo proyectos reales mientras aprendo. Interesado en el desarrollo fullstack, la arquitectura de software y la cultura open source.",
+  photo: "assets/img/mi-foto.png",
   github: "https://github.com/samarober",
   email: "samarober12@gmail.com",
+  // Lo que aparece en la "terminal" del hero
+  focus: ["backend", "java", "postgreSQL", "docker"],
+  // Enlaces de la sección de contacto (deja url en null para ocultarlo)
+  social: [
+    { label: "GitHub", url: "https://github.com/samarober" },
+    { label: "LinkedIn", url: null },
+    { label: "Steam Workshop", url: "https://steamcommunity.com/id/Samacleto/myworkshopfiles/" },
+  ],
 };
 
-export const projects = [
+// Estados posibles: "En desarrollo", "Publicado", "Completado", "Archivado"
+const projects = [
   {
     id: 1,
     title: "Sistema TPV",
@@ -30,10 +46,21 @@ export const projects = [
     status: "Publicado",
     featured: false,
   },
+  {
+    id: 3,
+    title: "Este portfolio",
+    description:
+      "Web personal hecha desde cero con HTML, CSS y JavaScript sin frameworks, desplegada en GitHub Pages. El contenido se genera a partir de un único archivo de datos.",
+    tags: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/samarober/my-portfolio",
+    demo: null,
+    status: "Completado",
+    featured: false,
+  },
 ];
 
-export const techStack = [
+const techStack = [
   { category: "Backend & Base de Datos", items: ["Java", "PostgreSQL", "SQL"] },
   { category: "Infraestructura & Herramientas", items: ["Docker", "Git", "GitHub"] },
-  { category: "Frontend", items: ["React", "JavaScript", "Tailwind CSS"] }
+  { category: "Frontend", items: ["React", "JavaScript", "HTML", "CSS", "Tailwind CSS"] },
 ];
