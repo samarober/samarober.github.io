@@ -87,9 +87,9 @@ const cv = {
   ],
 
   education: [
-    { title: "CFGS Desarrollo de Aplicaciones Web (DAW)", org: "IES Caminàs, Castellón", dates: "2024 – 2026" },
+    { title: "CFGS Desarrollo de Aplicaciones Web (DAW)", org: "IES Caminàs, Castellón", dates: "2024 – actualidad" },
     { title: "CFGM Sistemas Microinformáticos y Redes (SMR)", org: "Centro de Formación Implika", dates: "2021 – 2023" },
-    { title: "Monitor de Ocio y Tiempo Libre", org: "eDocentes", dates: "" },
+    { title: "Monitor de Ocio y Tiempo Libre", org: "eDocentes", dates: "2026" },
   ],
 
   languages: "Español y valenciano: nativo · Inglés: A2 (lectura de documentación técnica)",
