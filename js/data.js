@@ -36,6 +36,17 @@ const projects = [
     featured: true,
   },
   {
+    id: 4,
+    title: "FPV Lap Timer — ESP32",
+    description:
+      "Cronómetro de vueltas para drones FPV: un ESP32 detecta el paso del dron por el RSSI de su señal de vídeo de 5.8 GHz y envía los tiempos por WebSocket a una web móvil que los canta en voz alta. Firmware modular con FreeRTOS, tests unitarios y CI, sobre hardware reciclado de un monitor FPV.",
+    tags: ["ESP32", "C++", "FreeRTOS", "JavaScript", "WebSockets"],
+    github: "https://github.com/samarober/fpv-lap-timer",
+    demo: null,
+    status: "Publicado",
+    featured: true,
+  },
+  {
     id: 2,
     title: "Community Patch — Project Zomboid",
     description:
@@ -52,8 +63,8 @@ const projects = [
     description:
       "Web personal hecha desde cero con HTML, CSS y JavaScript sin frameworks, desplegada en GitHub Pages. El contenido se genera a partir de un único archivo de datos.",
     tags: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/samarober/my-portfolio",
-    demo: null,
+    github: "https://github.com/samarober/samarober.github.io",
+    demo: "https://samarober.github.io/",
     status: "Completado",
     featured: false,
   },
@@ -63,4 +74,5 @@ const techStack = [
   { category: "Backend & Base de Datos", items: ["Java", "PostgreSQL", "SQL"] },
   { category: "Infraestructura & Herramientas", items: ["Docker", "Git", "GitHub"] },
   { category: "Frontend", items: ["React", "JavaScript", "HTML", "CSS", "Tailwind CSS"] },
+  { category: "Sistemas embebidos", items: ["ESP32", "C++", "FreeRTOS", "PlatformIO"] },
 ];

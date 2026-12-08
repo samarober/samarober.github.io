@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roberto · CV</title>
+  <meta name="description" content="Currículum de Roberto Samaniego Moreno: desarrollador web junior y técnico de sistemas." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/cv.css" />
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../" class="nav__logo">
+        <span class="accent">&gt;</span> roberto<span class="cursor">_</span>
+      </a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="../#stack">stack</a></li>
+        <li><a href="../#proyectos">proyectos</a></li>
+        <li><a href="../#contacto">contacto</a></li>
+        <li><a href="./" class="nav__link--active" aria-current="page">cv</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container cv-page">
+    <div class="cv-toolbar">
+      <h2 class="section__title">// curriculum vitae</h2>
+      <div class="cv-toolbar__actions">
+        <a class="btn btn--primary" id="cv-download" hidden>Descargar PDF</a>
+        <button class="btn btn--secondary" id="cv-print" type="button">Imprimir</button>
+      </div>
+    </div>
+
+    <article class="cv card" id="cv"></article>
+  </main>
+
+  <footer class="footer">
+    <p><span class="accent">&lt;/&gt;</span> <a href="../">Volver al portfolio</a></p>
+  </footer>
+
+  <script src="../js/cv-data.js"></script>
+  <script src="../js/cv.js"></script>
+</body>
+</html>
