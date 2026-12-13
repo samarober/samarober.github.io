@@ -13,7 +13,7 @@ const profile = {
   github: "https://github.com/samarober",
   email: "samarober12@gmail.com",
   // Lo que quiero que salga en la "terminal" del hero
-  focus: ["backend", "java", "postgreSQL", "docker"],
+  focus: ["php", "JavaScript", "postgreSQL", "docker"],
   // Enlaces de la sección de contacto (si pongo url a null, se ocultan)
   social: [
     { label: "GitHub", url: "https://github.com/samarober" },
