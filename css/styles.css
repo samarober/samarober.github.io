@@ -1,6 +1,6 @@
 /* =========================================
    VARIABLES DE DISEÑO
-   Cambia aquí colores, fuentes y espaciados
+   Si quiero cambiar colores, fuentes o espaciados, lo hago aquí
    ========================================= */
 :root {
   /* Fondos (equivalen a gray-950 / 900 / 800 de Tailwind) */
@@ -536,7 +536,7 @@ img {
   animation: fadeUp 400ms ease both;
 }
 
-/* Línea de acento superior que aparece al hacer hover */
+/* Línea de acento arriba de la tarjeta, la enseño al hacer hover */
 .project::before {
   content: "";
   position: absolute;

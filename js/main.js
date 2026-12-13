@@ -1,11 +1,11 @@
 // =========================================
 // LÓGICA DEL PORTFOLIO
-// Lee los datos de data.js y pinta la página.
+// Cojo los datos de data.js y pinto la página con ellos.
 // =========================================
 
 const $ = (selector) => document.querySelector(selector);
 
-// Crea un elemento con clase y texto en una sola línea
+// Atajo mío para crear un elemento con clase y texto en una sola línea
 function el(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -21,7 +21,7 @@ const ICONS = {
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>',
 };
 
-// Clase CSS para cada estado de proyecto
+// La clase CSS que le toca a cada estado de proyecto
 const STATUS_CLASS = {
   "En desarrollo": "status--dev",
   "Publicado": "status--published",
@@ -49,7 +49,7 @@ function renderHero() {
   typeFocus();
 }
 
-// Efecto de "escritura" en la terminal
+// Efecto de "escritura" en la terminal (si el sistema pide menos animaciones, lo muestro de golpe)
 function typeFocus() {
   const target = $("#focus-value");
   const text = "[" + profile.focus.map((f) => "'" + f + "'").join(", ") + "]";
@@ -154,10 +154,16 @@ function renderProjects(filter) {
     ? projects
     : projects.filter((p) => p.tags.includes(filter));
 
-  // Destacados primero
+  // Pongo los destacados primero
   [...list]
     .sort((a, b) => Number(b.featured) - Number(a.featured))
     .forEach((p) => grid.appendChild(projectCard(p)));
+}
+
+// Proyectos personales: aquí no quiero filtros, los saco en el orden de data.js
+function renderPersonalProjects() {
+  const grid = $("#personal-grid");
+  personalProjects.forEach((p) => grid.appendChild(projectCard(p)));
 }
 
 function renderFilters() {
@@ -241,7 +247,7 @@ function setupNav() {
   );
 }
 
-// Aparición suave de las secciones al hacer scroll
+// Hago que las secciones aparezcan suavemente al hacer scroll
 function setupReveal() {
   const items = document.querySelectorAll(".reveal");
   if (!("IntersectionObserver" in window)) {
@@ -270,6 +276,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderStack();
   renderFilters();
   renderProjects("Todos");
+  renderPersonalProjects();
   renderContact();
   setupNav();
   setupReveal();

@@ -1,8 +1,8 @@
 // =========================================
 // DATOS DEL CURRÍCULUM (página /cv)
-// Edita este archivo para actualizar el CV de la web.
-// El PDF descargable va en cv/CV_Roberto_Samaniego.pdf: si existe,
-// aparece automáticamente el botón "Descargar PDF".
+// Aquí actualizo el CV de la web.
+// El PDF lo dejo en cv/CV_Roberto_Samaniego.pdf: mientras exista,
+// el botón "Descargar PDF" aparece solo.
 // =========================================
 
 const cv = {

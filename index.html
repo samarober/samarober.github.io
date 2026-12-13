@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Roberto · Portfolio</title>
-  <meta name="description" content="Portfolio de Roberto, estudiante de Desarrollo de Aplicaciones Web." />
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <title>Roberto Samaniego · Portfolio</title>
+  <meta name="description" content="Portfolio de Roberto Samaniego, estudiante de Desarrollo de Aplicaciones Web." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 
   <!-- Fuentes -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,7 +23,7 @@
   <nav class="nav" id="nav">
     <div class="nav__inner">
       <a href="#inicio" class="nav__logo">
-        <span class="accent">&gt;</span> <span id="nav-name">roberto</span><span class="cursor">_</span>
+        <span class="accent">&gt;</span> <span id="nav-name">roberto samaniego</span><span class="cursor">_</span>
       </a>
       <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
         <span></span><span></span>
@@ -30,6 +31,7 @@
       <ul class="nav__links" id="nav-links">
         <li><a href="#stack">stack</a></li>
         <li><a href="#proyectos">proyectos</a></li>
+        <li><a href="#personales">personales</a></li>
         <li><a href="#contacto">contacto</a></li>
         <li><a href="cv/">cv</a></li>
       </ul>
@@ -53,7 +55,7 @@
           <a class="btn btn--secondary" id="btn-github" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
 
-        <!-- El toque 'dev' tipo terminal -->
+        <!-- Mi toque 'dev' tipo terminal -->
         <div class="terminal">
           <span class="accent">&gt;</span>
           <span class="t-key">focus.current</span>
@@ -85,6 +87,14 @@
     </section>
 
     <!-- =========================================
+         PROYECTOS PERSONALES
+         ========================================= -->
+    <section class="section reveal" id="personales">
+      <h2 class="section__title">// proyectos personales</h2>
+      <div class="grid grid--2" id="personal-grid"></div>
+    </section>
+
+    <!-- =========================================
          CONTACTO
          ========================================= -->
     <section class="section reveal" id="contacto">
@@ -113,7 +123,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <!-- Los datos van primero, la lógica después -->
+  <!-- Cargo primero los datos y después la lógica, si no main.js no los encuentra -->
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
 </body>

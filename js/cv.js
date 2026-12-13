@@ -1,6 +1,6 @@
 // =========================================
 // PÁGINA DEL CV
-// Lee los datos de cv-data.js y pinta el currículum.
+// Cojo los datos de cv-data.js y pinto el currículum con ellos.
 // =========================================
 
 const $ = (selector) => document.querySelector(selector);
@@ -101,7 +101,7 @@ function renderCV() {
   root.appendChild(lang);
 }
 
-// El botón de PDF sólo aparece si el archivo está subido en cv/
+// El botón de PDF solo lo enseño si tengo el archivo subido en cv/
 async function setupDownload() {
   const btn = $("#cv-download");
   try {
@@ -112,7 +112,7 @@ async function setupDownload() {
       btn.hidden = false;
     }
   } catch {
-    /* sin PDF: se queda oculto */
+    /* si no he subido el PDF, lo dejo oculto */
   }
 }
 

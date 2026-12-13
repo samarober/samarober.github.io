@@ -1,6 +1,6 @@
 /* =========================================
    PÁGINA DEL CV (/cv)
-   Reutiliza las variables y componentes de styles.css
+   Aprovecho las variables y componentes de styles.css
    ========================================= */
 
 .cv-page {
@@ -25,7 +25,7 @@
   justify-content: center;
 }
 
-/* .btn define display y anularía el atributo hidden */
+/* Ojo: .btn define display y me anularía el atributo hidden */
 .cv-toolbar [hidden] {
   display: none !important;
 }

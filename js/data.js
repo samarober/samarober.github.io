@@ -1,20 +1,20 @@
 // =========================================
 // DATOS DEL PORTFOLIO
-// Edita este archivo para cambiar el contenido de la web.
-// No hace falta tocar el HTML ni el resto del JS.
+// Para cambiar el contenido de la web me basta con tocar este archivo;
+// el HTML y el resto del JS no los necesito tocar.
 // =========================================
 
 const profile = {
-  name: "Roberto",
+  name: "Roberto Samaniego",
   role: "Estudiante de Desarrollo de Aplicaciones Web",
   shortBio:
     "Construyendo proyectos reales mientras aprendo. Interesado en el desarrollo fullstack, la arquitectura de software y la cultura open source.",
   photo: "assets/img/mi-foto.png",
   github: "https://github.com/samarober",
   email: "samarober12@gmail.com",
-  // Lo que aparece en la "terminal" del hero
+  // Lo que quiero que salga en la "terminal" del hero
   focus: ["backend", "java", "postgreSQL", "docker"],
-  // Enlaces de la sección de contacto (deja url en null para ocultarlo)
+  // Enlaces de la sección de contacto (si pongo url a null, se ocultan)
   social: [
     { label: "GitHub", url: "https://github.com/samarober" },
     { label: "LinkedIn", url: null },
@@ -22,7 +22,7 @@ const profile = {
   ],
 };
 
-// Estados posibles: "En desarrollo", "Publicado", "Completado", "Archivado"
+// Estados que puedo usar: "En desarrollo", "Publicado", "Completado", "Archivado"
 const projects = [
   {
     id: 1,
@@ -47,17 +47,6 @@ const projects = [
     featured: true,
   },
   {
-    id: 2,
-    title: "Community Patch — Project Zomboid",
-    description:
-      "Mod publicado en Steam Workshop bajo la firma Samacleto. Centrado en mejorar la experiencia de la comunidad de jugadores mediante correcciones y ajustes de calidad de vida.",
-    tags: ["Lua", "Steam Workshop", "Game Modding"],
-    github: null,
-    demo: "https://steamcommunity.com/id/Samacleto/myworkshopfiles/",
-    status: "Publicado",
-    featured: false,
-  },
-  {
     id: 3,
     title: "Este portfolio",
     description:
@@ -66,6 +55,22 @@ const projects = [
     github: "https://github.com/samarober/samarober.github.io",
     demo: "https://samarober.github.io/",
     status: "Completado",
+    featured: false,
+  },
+];
+
+// Mis proyectos personales: no van enfocados a venderme como desarrollador,
+// pero enseñan otras cosas que me gustan. Uso el mismo formato que en "projects".
+const personalProjects = [
+  {
+    id: 1,
+    title: "Torre Batalla",
+    description:
+      "Proyecto fan sin ánimo de lucro inspirado en la Torre Batalla de Pokémon: combates encadenados con un equipo aleatorio o uno propio, con un modo clásico y otro «Random total» (movimientos, habilidad y objeto al azar). Hecho con JavaScript sin frameworks sobre Vite y el motor de combate de Pokémon Showdown.",
+    tags: ["JavaScript", "Vite", "HTML", "CSS"],
+    github: null,
+    demo: "https://torre-batalla.vercel.app/",
+    status: "En desarrollo",
     featured: false,
   },
 ];
